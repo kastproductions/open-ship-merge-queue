@@ -1,0 +1,7 @@
+version: 1
+mode: enforce
+rules:
+  - purpose: Every change in this scratch Repo is routine
+    paths: ["**"]
+    verdict:
+      open_ship: approves
